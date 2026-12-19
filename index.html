@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chap Corner | Chaap & Rumali Roti</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+html{scroll-behavior:smooth;}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:#191919;
+padding:18px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#ff8c32;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-size:14px;
+}
+
+.hero{
+min-height:470px;
+display:flex;
+align-items:center;
+padding:55px 7%;
+background:
+linear-gradient(90deg,#111 5%,rgba(0,0,0,.35)),
+url("https://images.unsplash.com/photo-1544025162-d76694265947?w=1400")
+center/cover;
+}
+
+.hero-content{max-width:520px;}
+
+.hero h1{
+font-size:48px;
+line-height:1.2;
+margin-bottom:18px;
+}
+
+.orange{color:#ff8c32;}
+
+.hero p{
+color:#ddd;
+line-height:1.7;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:#f07822;
+color:white;
+padding:13px 22px;
+border-radius:7px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{padding:55px 7%;}
+
+.heading{
+text-align:center;
+font-size:32px;
+margin-bottom:32px;
+}
+
+.menu{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+}
+
+.card{
+background:#202020;
+border:1px solid #333;
+border-radius:12px;
+overflow:hidden;
+text-align:center;
+padding-bottom:20px;
+}
+
+.card img{
+width:100%;
+height:185px;
+object-fit:cover;
+}
+
+.card h3{margin:15px 0 8px;}
+
+.card p{
+color:#aaa;
+font-size:14px;
+margin:8px;
+}
+
+.price{
+color:#ff8c32;
+font-size:23px;
+font-weight:bold;
+margin:15px;
+}
+
+.badge{
+display:inline-block;
+background:#432719;
+color:#ffad69;
+padding:6px 12px;
+border-radius:20px;
+font-size:12px;
+margin-top:10px;
+}
+
+.offer{
+background:linear-gradient(135deg,#8e3510,#e87520);
+padding:40px 15px;
+border-radius:14px;
+text-align:center;
+}
+
+.offer h2{
+font-size:30px;
+margin-bottom:12px;
+}
+
+.offer p{margin-bottom:20px;}
+
+.about{
+background:#191919;
+text-align:center;
+line-height:1.8;
+color:#ccc;
+}
+
+.contact{
+text-align:center;
+background:#1a1a1a;
+}
+
+.contact p{
+color:#ccc;
+margin:15px;
+}
+
+footer{
+background:#080808;
+padding:25px;
+text-align:center;
+color:#888;
+}
+
+@media(max-width:600px){
+header{
+flex-direction:column;
+gap:15px;
+}
+nav a{margin:0 6px;}
+.hero{min-height:390px;}
+.hero h1{font-size:38px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🔥 Chap Corner</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>Delicious <span class="orange">Chaap</span>
+& Fresh Rumali Roti!</h1>
+
+<p>
+Enjoy mouth-watering chaap, rich flavours
+and soft rumali roti. A perfect treat
+for every food lover!
+</p>
+
+<a href="#menu" class="btn">Explore Our Menu →</a>
+</div>
+</div>
+
+<section id="menu">
+<h2 class="heading">Our <span class="orange">Menu</span></h2>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600">
+<span class="badge">Customer Favourite</span>
+<h3>Malai Chaap</h3>
+<p>Creamy and delicious chaap</p>
+<div class="price">₹120</div>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20Malai%20Chaap">Order Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600">
+<h3>Masala Chaap</h3>
+<p>Spicy masala special chaap</p>
+<div class="price">₹110</div>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20Masala%20Chaap">Order Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600">
+<h3>Afghani Chaap</h3>
+<p>Rich and creamy Afghani flavour</p>
+<div class="price">₹140</div>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20Afghani%20Chaap">Order Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600">
+<h3>Rumali Roti</h3>
+<p>Soft and freshly prepared roti</p>
+<div class="price">₹15</div>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20Rumali%20Roti">Order Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600">
+<h3>Chaap & Roti Combo</h3>
+<p>Delicious chaap with rumali roti</p>
+<div class="price">₹150</div>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20Chaap%20Combo">Order Now</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600">
+<h3>Special Platter</h3>
+<p>A tasty special food platter</p>
+<div class="price">₹180</div>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX?text=I%20want%20Special%20Platter">Order Now</a>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="offer">
+<h2>🔥 Special Food Deals</h2>
+<p>Good food, great taste and happy moments!</p>
+<a href="#menu" class="btn"
+style="background:white;color:#a33d12">
+View Menu
+</a>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2 class="heading">
+About <span class="orange">Us</span>
+</h2>
+<p>
+Welcome to Chap Corner! We love serving
+delicious chaap and fresh rumali roti.
+Our aim is to make every food experience
+special with great taste and quality.
+</p>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="heading">
+Visit <span class="orange">Us</span>
+</h2>
+
+<p>📍 Your Shop Address Here</p>
+<p>📞 Your Phone Number Here</p>
+
+<a class="btn"
+href="https://wa.me/91XXXXXXXXXX">
+WhatsApp Order
+</a>
+
+<br><br>
+
+<a class="btn"
+href="https://maps.google.com">
+Find Our Location
+</a>
+</section>
+
+<footer>
+<h3>🔥 Chap Corner</h3>
+<p style="margin-top:10px">
+Chaap • Rumali Roti • Great Taste
+</p>
+<p style="margin-top:12px">
+© 2026 Chap Corner. All Rights Reserved.
+</p>
+</footer>
+
+</body>
+</html>
